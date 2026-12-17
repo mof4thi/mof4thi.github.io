@@ -21,7 +21,7 @@ Les équipes terrain rapportaient des données de mission sur clés USB. Ces don
 - **Aucune autre issue.** La sortie HDMI est désactivée au niveau du noyau depuis GRUB, et le Bluetooth est arrêté, désactivé et masqué.
 - **Juste ce qu’il faut de liberté.** Une règle polkit ciblée permet à l’utilisateur de changer de réseau Wi-Fi sans droits administrateur, et rien de plus.
 
-### Ce qui se passe quand une clé est branchée
+### Ce qui se passe quand une clé USB est branchée
 
 1. **Analyser d’abord.** Seul un port désigné est lu. La clé est analysée à la recherche de malwares, tout élément suspect est mis en quarantaine, et rien n’avance tant qu’une nouvelle analyse n’est pas saine.
 2. **Décrire la mission.** L’opérateur choisit la mission et remplit un court formulaire, dont chaque champ est vérifié avant d’être accepté.
