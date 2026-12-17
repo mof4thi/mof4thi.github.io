@@ -28,7 +28,7 @@ The detection side was a nice surprise. It also finds hidden AirTags, skimmers a
 | Part | What it is | Rough price |
 | --- | --- | --- |
 | [Seeed Studio XIAO ESP32-C5](https://www.seeedstudio.com/) | Dual-band (2.4 GHz + 5 GHz) WiFi and Bluetooth LE dev board, with an external antenna connector | about €7 |
-| Dual-band antenna + U.FL/IPEX cable | Gives it real range on both bands | about €6 |
+| Dual-band antenna (8 dBi) + U.FL/IPEX pigtail | Gives it real range on 2.4 and 5 GHz | about €6 |
 | Any USB-C power bank | Powers it; no screen needed | already had one |
 
 Total is around €13 to €15 depending on the power bank. The whole thing is held together with a strip of electrical tape, which suits it fine.

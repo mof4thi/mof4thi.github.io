@@ -28,7 +28,7 @@ Le côté détection a été une bonne surprise. Il repère aussi les AirTags ca
 | Élément | Ce que c’est | Prix indicatif |
 | --- | --- | --- |
 | [Seeed Studio XIAO ESP32-C5](https://www.seeedstudio.com/) | Carte de développement WiFi bi-bande (2,4 GHz + 5 GHz) et Bluetooth LE, avec connecteur d’antenne externe | environ 7 € |
-| Antenne bi-bande + câble U.FL/IPEX | Lui donne une vraie portée sur les deux bandes | environ 6 € |
+| Antenne bi-bande 8 dBi + pigtail U.FL/IPEX | Lui donne une vraie portée en 2,4 et 5 GHz | environ 6 € |
 | N’importe quelle batterie externe USB-C | L’alimente ; aucun écran nécessaire | j’en avais déjà une |
 
 Le total tourne autour de 13 à 15 € selon la batterie externe. Le tout est maintenu par une bande de ruban adhésif isolant, ce qui lui va très bien.
