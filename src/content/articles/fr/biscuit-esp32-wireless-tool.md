@@ -7,7 +7,7 @@ tags: [esp32, wifi, bluetooth, ble, hardware, flipper-zero]
 draft: false
 ---
 
-> **Remarque :** ceci est un carnet de construction, pas un guide d’attaque. Tout ce qui est montré ici a été réalisé sur mon propre réseau de lab et mes propres appareils. Émettre des trames de désauthentification, de fausses demandes d’appairage ou un portail captif frauduleux contre des réseaux ou des appareils qui ne vous appartiennent pas, ou que vous n’êtes pas explicitement autorisé à tester, est illégal en France comme presque partout ailleurs. Scannez de façon responsable.
+> **Remarque :** je n’ai fait tourner ceci que sur mon propre réseau et mes propres appareils. La désauthentification, l’usurpation BLE et les faux portails captifs sont illégaux à utiliser contre tout ce qui ne vous appartient pas ou que vous n’êtes pas autorisé à tester.
 
 ## De quoi il s’agit
 
@@ -15,13 +15,13 @@ J’ai construit un outil de sécurité sans fil de poche pour environ 15 € de
 
 ![L’appareil terminé : un XIAO ESP32-C5 avec une antenne bi-bande, scotché à une batterie externe, à côté de l’application Biscuit Manager](/images/biscuit/device.jpg)
 
-Ce qui m’intéresse le plus, ce ne sont pas les attaques. C’est tout ce que cet objet sait **détecter** : des traceurs Bluetooth cachés qui vous suivent, des skimmers de carte bancaire, des points d’accès malveillants, des drones, et même d’autres gadgets de hacking à proximité. C’est un outil de défenseur, et c’est l’angle qui me tient le plus à cœur.
+Il fait aussi les attaques, mais une grande partie se contente d’écouter : voir ce qui émet autour de soi, des réseaux WiFi aux traceurs Bluetooth.
 
 ## Pourquoi je l’ai construit
 
-Je travaille côté blue team et je prépare la certification HTB CPTS côté offensif. Le sans-fil est un angle mort dans l’expérience pratique de la plupart des analystes SOC : on lit des choses sur les attaques de désauthentification et les portails captifs, mais on voit rarement à quoi elles ressemblent réellement sur les ondes. Le moyen le moins cher de combler ce manque, c’est de construire l’outil qui produit ces signaux, dans un lab contrôlé, et de les observer.
+Surtout par curiosité, et parce que ça coûte presque rien. Le sans-fil est un angle mort dans beaucoup de travail en SOC : on lit des choses sur les attaques de désauthentification ou les portails captifs, mais on voit rarement à quoi ça ressemble vraiment. Pour à peu près le prix d’un déjeuner, je pouvais construire l’objet qui produit ces signaux et les observer dans mon propre lab.
 
-Et il se trouve que c’est aussi un petit détecteur réellement utile à avoir sur soi, ce à quoi je ne m’attendais pas au départ.
+Le côté détection a été une bonne surprise. Il repère aussi les AirTags cachés, les skimmers et les points d’accès malveillants, ce qui le rend vraiment pratique à avoir dans un sac, et pas seulement un jouet de lab.
 
 ## Le matériel
 
@@ -38,8 +38,6 @@ L’ESP32-C5 a son importance ici : c’est la puce bi-bande, donc l’appareil 
 ## Flasher le firmware
 
 Pas de toolchain, pas de soudure. Le firmware Biscuit se flashe directement depuis le navigateur avec le flasheur web [espterminator.com](https://espterminator.com/) : on branche la carte à un ordinateur en USB-C, on choisit la carte, et on flashe. Cela prend deux minutes.
-
-J’ai suivi [cette vidéo de montage](https://youtu.be/4Jmmtj3WN7M) pour le câblage et le flashage, c’est le tutoriel le plus clair que j’aie trouvé.
 
 ## Appairer l’application
 

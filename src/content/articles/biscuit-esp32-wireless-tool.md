@@ -7,7 +7,7 @@ tags: [esp32, wifi, bluetooth, ble, hardware, flipper-zero]
 draft: false
 ---
 
-> **Note:** This is a build log, not an attack guide. Everything shown here was run on my own lab network and my own devices. Transmitting deauthentication frames, spoofed pairing requests or fake captive portals against networks or devices you do not own, or do not have written permission to test, is illegal in France and almost everywhere else. Scan responsibly.
+> **Note:** I only ran this on my own network and devices. Deauth, BLE spoofing and fake captive portals are illegal to use against anything you do not own or are not allowed to test.
 
 ## What it is
 
@@ -15,13 +15,13 @@ I built a pocket-sized wireless security tool for about €15 in parts: a dev bo
 
 ![The finished device: a XIAO ESP32-C5 with a dual-band antenna, taped to a power bank, next to the Biscuit Manager app](/images/biscuit/device.jpg)
 
-The interesting part, for me, is not the attacks. It is everything this thing can **detect**: hidden Bluetooth trackers following you, credit-card skimmers, rogue access points, drones, even other hacking gadgets nearby. That is a defender's tool, and it is the angle I care about most.
+It does the attacks too, but a lot of what it does is just listening: seeing what is broadcasting around you, from WiFi networks to Bluetooth trackers.
 
 ## Why I built it
 
-I work on the blue-team side and I am preparing for the HTB CPTS on the offensive side. Wireless is a gap in most SOC analysts' hands-on experience: you read about deauth attacks and evil portals, but you rarely see what they actually look like on the air. The cheapest way to close that gap is to build the tool that produces those signals, in a controlled lab, and watch them.
+Mostly curiosity, and it is cheap. Wireless is a blind spot in a lot of SOC work: you read about deauth attacks or evil portals, but you rarely see what one actually looks like. For about the price of lunch I could build the thing that makes those signals and watch them in my own lab.
 
-It also turns out to be a genuinely useful little detector to carry around, which I did not expect going in.
+The detection side was a nice surprise. It also finds hidden AirTags, skimmers and rogue access points, which makes it genuinely handy to have in a bag, not just a lab toy.
 
 ## The parts
 
@@ -38,8 +38,6 @@ The ESP32-C5 matters here: it is the dual-band chip, so the device can see and w
 ## Flashing the firmware
 
 No toolchain, no soldering. The Biscuit firmware is flashed straight from the browser using the web flasher at [espterminator.com](https://espterminator.com/): plug the board into a laptop over USB-C, pick the board, and flash. It takes a couple of minutes.
-
-I followed [this build video](https://youtu.be/4Jmmtj3WN7M) for the wiring and flashing, which is the clearest walkthrough I found.
 
 ## Pairing with the app
 
