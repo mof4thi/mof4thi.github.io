@@ -1,5 +1,5 @@
 ---
-title: 'J’ai construit un outil de sécurité WiFi et Bluetooth à 15 € avec un ESP32 et une batterie externe'
+title: 'J’ai construit un outil de sécurité WiFi et Bluetooth à 20 € avec un ESP32 et une batterie externe'
 date: 2026-12-17
 summary: "Comment j’ai transformé une carte Seeed XIAO ESP32-C5, une antenne bi-bande et une batterie externe en un scanner sans fil de poche sous le firmware Biscuit, avec un tour d’horizon de ce qu’il sait détecter et faire."
 category: hardware
@@ -11,7 +11,7 @@ draft: false
 
 ## De quoi il s’agit
 
-J’ai construit un outil de sécurité sans fil de poche pour environ 15 € de matériel : une carte de développement, une antenne bi-bande et une batterie externe que j’avais déjà. Il tourne sous le firmware ouvert **Biscuit** et se pilote depuis une application Android via Bluetooth : une fois configuré, il n’a ni écran ni câble. Il couvre l’essentiel de la partie sans fil d’un Flipper Zero à 170 €, c’est-à-dire le WiFi et le Bluetooth, qui sur un Flipper nécessitent une carte d’extension séparée.
+J’ai construit un outil de sécurité sans fil de poche pour environ 20 € de matériel : une carte de développement, une antenne bi-bande et une batterie externe que j’avais déjà. Il tourne sous le firmware ouvert **Biscuit** et se pilote depuis une application Android via Bluetooth : une fois configuré, il n’a ni écran ni câble. Il couvre l’essentiel de la partie sans fil d’un Flipper Zero à 180 €, c’est-à-dire le WiFi et le Bluetooth, qui sur un Flipper nécessitent une carte d’extension séparée.
 
 ![L’appareil terminé : un XIAO ESP32-C5 avec une antenne bi-bande, scotché à une batterie externe, à côté de l’application Biscuit Manager](/images/biscuit/device.jpg)
 
@@ -31,7 +31,7 @@ Le côté détection a été une bonne surprise. Il repère aussi les AirTags ca
 | Antenne bi-bande 8 dBi + pigtail U.FL/IPEX | Lui donne une vraie portée en 2,4 et 5 GHz | environ 6 € |
 | N’importe quelle batterie externe USB-C | L’alimente ; aucun écran nécessaire | j’en avais déjà une |
 
-Le total tourne autour de 13 à 15 € selon la batterie externe. Le tout est maintenu par une bande de ruban adhésif isolant, ce qui lui va très bien.
+Le total tourne autour de 18 à 20 € selon la batterie externe. Le tout est maintenu par une bande de ruban adhésif isolant, ce qui lui va très bien.
 
 L’ESP32-C5 a son importance ici : c’est la puce bi-bande, donc l’appareil peut voir et travailler sur les réseaux 5 GHz, pas seulement en 2,4 GHz. Beaucoup de montages ESP32 moins chers sont limités au 2,4 GHz.
 

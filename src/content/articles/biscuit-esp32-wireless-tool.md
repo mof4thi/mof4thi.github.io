@@ -1,5 +1,5 @@
 ---
-title: 'I built a €15 WiFi and Bluetooth security tool out of an ESP32 and a power bank'
+title: 'I built a €20 WiFi and Bluetooth security tool out of an ESP32 and a power bank'
 date: 2026-12-17
 summary: How I turned a Seeed XIAO ESP32-C5, a dual-band antenna and a spare power bank into a pocket wireless scanner running the Biscuit firmware, plus a tour of what it can detect and do.
 category: hardware
@@ -11,7 +11,7 @@ draft: false
 
 ## What it is
 
-I built a pocket-sized wireless security tool for about €15 in parts: a dev board, a dual-band antenna, and a power bank I already had. It runs the open **Biscuit** firmware and is driven from an Android app over Bluetooth, so there is no screen and no cables once it is set up. It covers most of the wireless side of a €170 Flipper Zero, the WiFi and Bluetooth part, which on a Flipper needs a separate add-on board.
+I built a pocket-sized wireless security tool for about €20 in parts: a dev board, a dual-band antenna, and a power bank I already had. It runs the open **Biscuit** firmware and is driven from an Android app over Bluetooth, so there is no screen and no cables once it is set up. It covers most of the wireless side of a €180 Flipper Zero, the WiFi and Bluetooth part, which on a Flipper needs a separate add-on board.
 
 ![The finished device: a XIAO ESP32-C5 with a dual-band antenna, taped to a power bank, next to the Biscuit Manager app](/images/biscuit/device.jpg)
 
@@ -31,7 +31,7 @@ The detection side was a nice surprise. It also finds hidden AirTags, skimmers a
 | Dual-band antenna (8 dBi) + U.FL/IPEX pigtail | Gives it real range on 2.4 and 5 GHz | about €6 |
 | Any USB-C power bank | Powers it; no screen needed | already had one |
 
-Total is around €13 to €15 depending on the power bank. The whole thing is held together with a strip of electrical tape, which suits it fine.
+Total is around €18 to €20 depending on the power bank. The whole thing is held together with a strip of electrical tape, which suits it fine.
 
 The ESP32-C5 matters here: it is the dual-band chip, so the device can see and work on 5 GHz networks, not just 2.4 GHz. A lot of cheaper ESP32 builds are 2.4 GHz only.
 
